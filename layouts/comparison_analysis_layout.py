@@ -1,4 +1,3 @@
-# layouts/comparison_analysis_layout.py
 from dash import dcc, html
 
 def create_comparison_analysis_layout():
